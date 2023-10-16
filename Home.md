@@ -45,7 +45,7 @@ Accédez à l'onglet "Projets (Projects)" de **votre** dépôt. Créez un nouvea
 
 ## 6. Organiser les Tâches
 
-Créez des "milestones" (étapes) et organisez les tâches que vous avez converties en "issues" (problèmes) dans ces étapes. Vous pouvez vous baser sur le dépôt modèle pour cela.
+Créez des "milestones" (étapes) et organisez les tâches que vous avez converties en "issues" (problèmes) dans ces étapes. Vous pouvez vous baser sur le **[dépôt modèle](https://github.com/ETS-Fall-2023-GR03-INF155/TP-1_Template)** pour cela.
 
 > ![image](https://github.com/ETS-Fall-2023-GR03-INF155/.github/assets/10519369/514584db-d8d0-46da-b67c-f168dfcfb5ff)
 
